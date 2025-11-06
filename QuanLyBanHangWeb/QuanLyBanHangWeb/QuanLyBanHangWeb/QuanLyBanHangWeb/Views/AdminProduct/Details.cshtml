@@ -1,0 +1,90 @@
+﻿@model QuanLyBanHangWeb.Models.TbSanpham
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1 class="mt-4 mb-3 text-primary">Chi tiết Sản phẩm</h1>
+
+<div class="card p-4 shadow-lg text-dark">
+    <h4 class="text-primary">@Model.Tensanpham</h4>
+    <hr />
+    <dl class="row">
+
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Tensanpham)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Tensanpham)
+        </dd>
+
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Dongia)
+        </dt>
+        <dd class="col-sm-9">
+            @string.Format("{0:N0}", Model.Dongia) VNĐ
+        </dd>
+
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Soluong)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Soluong)
+        </dd>
+
+        <dt class="col-sm-3">
+            Hình ảnh
+        </dt>
+        <dd class="col-sm-9">
+            @if (!string.IsNullOrEmpty(Model.Hinhanh))
+            {
+                <img src="~/images/@Model.Hinhanh"
+                     alt="Product Image"
+                     style="max-width: 250px; height: auto; border: 1px solid #ddd; padding: 5px; margin-bottom: 10px; display: block;" />
+                <div><small class="text-secondary">Tên file: @Html.DisplayFor(model => model.Hinhanh)</small></div>
+            }
+            else
+            {
+                <span>Không có ảnh</span>
+            }
+        </dd>
+
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Mota)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.Raw(Model.Mota?.Replace("\n", "<br/>"))
+        </dd>
+
+        <dt class="col-sm-3">
+            Danh mục
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.MadanhmucNavigation.Tendanhmuc)
+        </dd>
+    </dl>
+</div>
+
+<hr />
+
+<form asp-controller="Cart" asp-action="AddToCart" method="post" class="mt-4 mb-4">
+    <input type="hidden" name="productId" value="@Model.Masanpham" />
+
+    <div class="d-flex align-items-center">
+        <label for="quantity" class="me-2 fw-bold text-dark">Số lượng:</label>
+        <input type="number" name="quantity" value="1" min="1" max="@Model.Soluong" class="form-control me-3" style="width: 80px;" />
+        <button type="submit" class="btn btn-success">
+            <i class="fas fa-shopping-cart"></i> Thêm vào Giỏ
+        </button>
+    </div>
+</form>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.Masanpham" class="btn btn-info text-white">Chỉnh sửa</a>
+    <a asp-action="Index" class="btn btn-secondary">Quay lại danh sách</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,116 @@
+﻿/* ================================================================= */
+/* Các quy tắc CSS mặc định của Bootstrap/ASP.NET Core */
+/* ================================================================= */
+html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+}
+
+/* ================================================================= */
+/* Các quy tắc Tùy chỉnh (Tông màu xanh dương đậm/sáng) */
+/* ================================================================= */
+
+/* 1. Nền Trang (Body Background) - Màu xanh gradient đậm */
+body {
+    background: linear-gradient(135deg, #0f4c81, #2196f3);
+    min-height: 100vh;
+}
+
+/* 2. Container nội dung chính - Giữ lại nền trắng để nổi bật */
+.container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+/* 3. Navbar Tùy chỉnh (Navbar Custom) - Xanh đậm nhất quán */
+.navbar-custom {
+    background-color: #002d62 !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s;
+}
+
+/* 4. Tên Ứng dụng/Logo (Navbar Brand) */
+.navbar-brand {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #ffffff !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* 5. Các Nút Điều hướng (Nav Links) */
+.navbar-nav .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    margin: 0 8px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+    /* 6. Hiệu ứng khi di chuột (Hover Effect) - Màu xanh sáng tương phản */
+    .navbar-nav .nav-link:hover {
+        background-color: #007bff;
+        color: #ffffff !important;
+        transform: translateY(-2px);
+    }
+
+/* 7. Footer */
+.footer {
+    background-color: #ffffff;
+    color: #6c757d !important;
+    padding: 15px 0;
+    box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* 8. Tiêu đề chào mừng (Welcome) */
+.text-center h1.display-4 {
+    color: #007bff;
+    font-weight: 700;
+    padding: 20px 0;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* 9. Bổ sung cho Index.cshtml */
+.text-primary-custom {
+    color: #007bff !important;
+}
+
+.p-5 {
+    background-color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    transition: all 0.3s;
+}
+
+    .btn-primary:hover {
+        background-color: #0056b3;
+        border-color: #0056b3;
+        transform: translateY(-1px);
+    }

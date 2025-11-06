@@ -1,0 +1,63 @@
+﻿@model QuanLyBanHangWeb.Models.TbSanpham
+
+@{
+    ViewData["Title"] = "Tạo mới Sản phẩm";
+}
+
+<h2 class="mt-4 mb-3 text-primary fw-bold">Tạo mới Sản phẩm</h2>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        @* ĐÃ ỔN: Thêm enctype="multipart/form-data" để upload file *@
+        <form asp-action="Create" enctype="multipart/form-data" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Tensanpham" class="control-label">Tên sản phẩm</label>
+                <input asp-for="Tensanpham" class="form-control" />
+                <span asp-validation-for="Tensanpham" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Dongia" class="control-label">Đơn giá</label>
+                <input asp-for="Dongia" class="form-control" type="number" />
+                <span asp-validation-for="Dongia" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Soluong" class="control-label">Số lượng</label>
+                <input asp-for="Soluong" class="form-control" type="number" />
+                <span asp-validation-for="Soluong" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="PictureFile" class="control-label">Tệp hình ảnh</label>
+                @* SỬA: Đổi nhãn sang tiếng Việt *@
+                <input asp-for="PictureFile" type="file" class="form-control" />
+                <span asp-validation-for="PictureFile" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Mota" class="control-label">Mô tả</label>
+                <textarea asp-for="Mota" class="form-control" rows="4"></textarea>
+                <span asp-validation-for="Mota" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Madanhmuc" class="control-label">Danh mục</label>
+                <select asp-for="Madanhmuc" class="form-control" asp-items="ViewBag.Madanhmuc"></select>
+                <span asp-validation-for="Madanhmuc" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mt-4">
+                <input type="submit" value="Tạo mới" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Quay lại danh sách</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

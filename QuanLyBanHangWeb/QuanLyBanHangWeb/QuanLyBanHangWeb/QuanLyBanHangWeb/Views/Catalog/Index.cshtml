@@ -1,0 +1,54 @@
+﻿@model IEnumerable<QuanLyBanHangWeb.Models.TbDanhmuc>
+
+@{
+    ViewData["Title"] = "Danh mục sản phẩm";
+}
+
+<h2 class="mt-4 mb-4 text-primary">Danh mục sản phẩm</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-success">
+        <i class="fas fa-plus-circle"></i> Tạo mới
+    </a>
+</p>
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <table class="table table-hover table-striped">
+            <thead class="bg-primary text-white">
+                <tr>
+                    <th style="width: 10%;">Mã DM</th>
+                    <th>Tên Danh mục</th>
+                    <th style="width: 30%;">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@Html.DisplayFor(modelItem => item.Madanhmuc)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Tendanhmuc)</td>
+                        <td>
+                            <a asp-action="Edit" asp-route-id="@item.Madanhmuc" class="btn btn-sm btn-info text-white">
+                                Chỉnh sửa
+                            </a>
+                            <a asp-action="Details" asp-route-id="@item.Madanhmuc" class="btn btn-sm btn-secondary">
+                                Chi tiết
+                            </a>
+                            <a asp-action="Delete" asp-route-id="@item.Madanhmuc" class="btn btn-sm btn-danger">
+                                Delete
+                            </a>
+                            <a asp-action="Index" asp-controller="AdminProduct" asp-route-id="@item.Madanhmuc" class="btn btn-sm btn-primary">
+                                Xem Sản phẩm
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://kit.fontawesome.com/your-font-awesome-kit.js" crossorigin="anonymous"></script>
+}

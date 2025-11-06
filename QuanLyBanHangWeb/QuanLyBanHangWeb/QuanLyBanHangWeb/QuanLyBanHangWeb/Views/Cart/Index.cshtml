@@ -1,0 +1,76 @@
+﻿@model List<QuanLyBanHangWeb.Models.CartItem>
+
+@{
+    ViewData["Title"] = "Giỏ hàng của bạn";
+
+    string productController = (User.Identity.IsAuthenticated && User.IsInRole("Admin"))
+                               ? "AdminProduct"
+                               : "PublicProduct";
+}
+
+<h2 class="mt-4 mb-4 text-primary fw-bold">Giỏ hàng</h2>
+
+@if (Model == null || !Model.Any())
+{
+    <div class="alert alert-info shadow-sm p-4">
+        Giỏ hàng của bạn hiện đang trống.
+        <a asp-controller="@productController" asp-action="Index">Tiếp tục mua sắm</a>
+    </div>
+}
+else
+{
+    <div class="card shadow-lg border-0">
+        <div class="card-body p-0">
+            <table class="table table-bordered table-striped mb-0">
+                <thead class="bg-dark text-white">
+                    <tr>
+                        <th class="py-3" style="width: 10%;">Ảnh</th>
+                        <th class="py-3">Tên sản phẩm</th>
+                        <th class="py-3 text-end" style="width: 15%;">Đơn giá</th>
+                        <th class="py-3 text-center" style="width: 15%;">Số lượng</th>
+                        <th class="py-3 text-end" style="width: 15%;">Thành tiền</th>
+                        <th class="py-3 text-center" style="width: 10%;">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td class="text-center">
+                                <img src="~/images/@item.Image"
+                                     alt="@item.ProductName"
+                                     style="width: 80px; height: 80px; object-fit: cover; border-radius: 4px;" />
+                            </td>
+                            <td>@item.ProductName</td>
+                            <td class="text-end">@string.Format("{0:N0}", item.UnitPrice) VNĐ</td>
+
+                            <td class="text-center">
+                                <form asp-action="UpdateQuantity" method="post" class="d-flex justify-content-center align-items-center">
+                                    <input type="hidden" name="productId" value="@item.ProductId" />
+                                    <input type="number" name="newQuantity" value="@item.Quantity" min="1" class="form-control form-control-sm me-2" style="width: 60px;" />
+                                    <button type="submit" class="btn btn-sm btn-secondary">Cập nhật</button>
+                                </form>
+                            </td>
+                            <td class="text-end fw-bold">@string.Format("{0:N0}", item.TotalPrice) VNĐ</td>
+                            <td class="text-center">
+                                <a asp-action="Remove" asp-route-id="@item.ProductId" class="btn btn-danger btn-sm">Xóa</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+                <tfoot>
+                    <tr class="table-info">
+                        <td colspan="4" class="text-end fw-bolder fs-5">Tổng cộng:</td>
+                        <td colspan="2" class="text-end fw-bolder text-danger fs-5">@string.Format("{0:N0}", Model.Sum(i => i.TotalPrice)) VNĐ</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+
+    <div class="mt-4 d-flex justify-content-end">
+        <a asp-controller="@productController" asp-action="Index" class="btn btn-primary me-2">Tiếp tục mua sắm</a>
+
+        <a asp-action="Checkout" class="btn btn-success shadow-lg">Thanh toán</a>
+    </div>
+}

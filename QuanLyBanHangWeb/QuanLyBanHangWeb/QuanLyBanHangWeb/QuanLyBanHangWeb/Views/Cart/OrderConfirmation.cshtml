@@ -1,0 +1,31 @@
+﻿@model dynamic
+
+@{
+    // Giữ nguyên nếu không có Model cụ thể, hoặc dùng Model.TbHoadon
+    ViewData["Title"] = "Đặt hàng Thành công";
+
+    // 1. Xác định Controller cần dùng dựa trên vai trò
+    // Nếu là Admin, dùng AdminProductController.
+    // Nếu không (Customer/Public), dùng PublicProductController.
+    string targetController = (User.Identity.IsAuthenticated && User.IsInRole("Admin"))
+                               ? "AdminProduct"
+                               : "PublicProduct";
+}
+@* <<< ĐÃ THÊM DÒNG TRỐNG Ở TRÊN >>> *@
+
+<div class="text-center mt-5">
+    <h1 class="text-success mb-3">🎉 Đặt hàng Thành công!</h1>
+    <p class="lead">Cảm ơn bạn đã mua hàng tại cửa hàng chúng tôi.</p>
+
+    @if (ViewData["OrderId"] != null)
+    {
+        <p class="fw-bold">Mã đơn hàng của bạn là: <span class="text-danger fs-5">#@ViewData["OrderId"]</span></p>
+    }
+
+    <div class="mt-5">
+        @* Logic chuyển hướng đã chính xác *@
+        <a asp-controller="@targetController" asp-action="Index" class="btn btn-primary btn-lg">
+            Tiếp tục mua sắm
+        </a>
+    </div>
+</div>

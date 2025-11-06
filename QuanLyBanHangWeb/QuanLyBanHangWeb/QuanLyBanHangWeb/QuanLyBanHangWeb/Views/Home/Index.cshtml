@@ -1,0 +1,46 @@
+﻿@model dynamic
+
+@{
+    ViewData["Title"] = "Trang Chủ";
+
+    // 1. Xác định Controller cần dùng dựa trên vai trò
+    // Nếu là Admin, dùng AdminProductController (để có thể CRUD)
+    // Nếu không, dùng PublicProductController (để xem và mua sắm)
+    string productController = (User.Identity.IsAuthenticated && User.IsInRole("Admin"))
+                               ? "AdminProduct"
+                               : "PublicProduct";
+}
+
+<div class="text-center p-5 rounded-lg shadow-lg">
+
+    <h1 class="display-4 mb-4">
+        Chào mừng đến với <span class="fw-bold text-primary-custom">TECHCLOUD</span>
+    </h1>
+
+    <p class="lead text-muted mb-4">
+        Hệ thống quản lý sản phẩm, danh mục và giỏ hàng hiện đại được xây dựng trên nền tảng ASP.NET Core.
+    </p>
+
+    <hr class="my-4">
+
+    <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+
+        <a asp-controller="@productController"
+           asp-action="Index"
+           class="btn btn-primary btn-lg px-4 gap-3">
+            Xem Sản Phẩm Ngay
+        </a>
+
+        @if (User.IsInRole("Admin"))
+        {
+            <a asp-controller="Catalog"
+               asp-action="Index"
+               class="btn btn-warning btn-lg px-4">
+                Quản Lý Danh Mục
+            </a>
+        }
+
+    </div>
+</div>
+
+@* Bạn có thể thêm các phần phụ khác tại đây *@

@@ -1,0 +1,101 @@
+﻿@model IEnumerable<QuanLyBanHangWeb.Models.TbSanpham>
+
+@{
+    ViewData["Title"] = "Danh sách Sản phẩm";
+
+    string publicController = "PublicProduct";
+    string adminController = "AdminProduct";
+}
+
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-danger" role="alert">
+        @TempData["ErrorMessage"]
+    </div>
+}
+
+<h2 class="mt-4 mb-4 text-primary fw-bold">Quản lý Sản phẩm</h2>
+
+<p class="mb-4">
+    @if (User.IsInRole("Admin"))
+    {
+        <a asp-controller="@adminController" asp-action="Create" class="btn btn-success shadow-sm">
+            <i class="fas fa-plus-circle"></i> Tạo mới
+        </a>
+    }
+</p>
+
+<div class="card p-3 mb-4 shadow-sm border-0 bg-light">
+    <form asp-action="Index" method="get">
+        <div class="d-flex align-items-center">
+            <div class="me-3">
+                <label for="donGiaMin" class="form-label visually-hidden">Đơn giá Min:</label>
+                <input type="number" name="donGiaMin" value="@ViewData["DonGiaMin"]" class="form-control" style="width: 150px;" placeholder="Giá thấp nhất" />
+            </div>
+            <div class="me-3">
+                <label for="donGiaMax" class="form-label visually-hidden">Đơn giá Max:</label>
+                <input type="number" name="donGiaMax" value="@ViewData["DonGiaMax"]" class="form-control" style="width: 150px;" placeholder="Giá cao nhất" />
+            </div>
+
+            <button type="submit" class="btn btn-primary shadow-sm">
+                <i class="fas fa-search"></i> Tìm kiếm
+            </button>
+
+            @if (ViewData["CatalogId"] != null)
+            {
+                <input type="hidden" name="id" value="@ViewData["CatalogId"]" />
+            }
+        </div>
+    </form>
+</div>
+
+
+<div class="card shadow-lg border-0">
+    <div class="card-body p-0">
+        <table class="table table-hover table-striped mb-0">
+            <thead class="bg-primary text-white">
+                <tr>
+                    <th class="py-3">Mã DM</th>
+                    <th class="py-3">Mã SP</th>
+                    <th class="py-3">Tên Sản phẩm</th>
+                    <th class="py-3 text-center">Hình ảnh</th>
+                    <th class="py-3 text-end">Đơn giá</th>
+                    <th class="py-3 text-center" style="width: 25%;">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@Html.DisplayFor(modelItem => item.Madanhmuc)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Masanpham)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Tensanpham)</td>
+
+                        <td class="text-center">
+                            @{
+                                // Kỹ thuật an toàn: Nếu item.Hinhanh là null/rỗng hoặc không tìm thấy file, sẽ dùng 'default.png'
+                                // Đảm bảo bạn có một file 'default.png' trong thư mục wwwroot/images
+                                string imagePath = string.IsNullOrEmpty(item.Hinhanh) ? "/images/default.png" : "/images/" + item.Hinhanh;
+                            }
+                            <img src="@imagePath"
+                                 alt="@item.Tensanpham"
+                                 onerror="this.onerror=null;this.src='/images/default.png';"
+                                 style="width: 60px; height: 60px; object-fit: cover; border: 1px solid #ddd; border-radius: 4px;" />
+                        </td>
+
+                        <td class="text-end fw-bold">@string.Format("{0:N0}", item.Dongia.GetValueOrDefault()) VNĐ</td>
+
+                        <td class="text-center">
+                            @if (User.IsInRole("Admin"))
+                            {
+                                <a asp-controller="@adminController" asp-action="Edit" asp-route-id="@item.Masanpham" class="btn btn-sm btn-info text-white me-1">Chỉnh sửa</a>
+                                <a asp-controller="@adminController" asp-action="Delete" asp-route-id="@item.Masanpham" class="btn btn-sm btn-danger me-1">Delete</a>
+                            }
+                            <a asp-controller="@publicController" asp-action="Details" asp-route-id="@item.Masanpham" class="btn btn-sm btn-secondary">Chi tiết</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

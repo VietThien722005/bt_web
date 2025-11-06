@@ -1,0 +1,79 @@
+﻿@page
+@model RegisterModel
+@{
+    ViewData["Title"] = "Đăng Ký Tài Khoản";
+}
+
+<h1 class="text-primary text-center mb-4">Đăng Ký Tài Khoản Mới</h1>
+
+<div class="row justify-content-center">
+    <div class="col-lg-10 col-md-10">
+        <div class="card p-4 shadow-lg">
+            <div class="row">
+                <div class="col-md-6 border-right">
+                    <h2 class="h5 text-dark mb-3">Tạo tài khoản mới</h2>
+                    <hr class="my-3" />
+                    <form id="registerForm" asp-route-returnUrl="@Model.ReturnUrl" method="post">
+                        <div asp-validation-summary="ModelOnly" class="text-danger" role="alert"></div>
+
+                        <div class="form-floating mb-3">
+                            <input asp-for="Input.Email" class="form-control" autocomplete="username" aria-required="true" placeholder="name@example.com" />
+                            <label asp-for="Input.Email" class="text-dark">Email</label>
+                            <span asp-validation-for="Input.Email" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <input asp-for="Input.Password" class="form-control" autocomplete="new-password" aria-required="true" placeholder="password" />
+                            <label asp-for="Input.Password" class="text-dark">Mật khẩu</label>
+                            <span asp-validation-for="Input.Password" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <input asp-for="Input.ConfirmPassword" class="form-control" autocomplete="new-password" aria-required="true" placeholder="password" />
+                            <label asp-for="Input.ConfirmPassword" class="text-dark">Xác nhận mật khẩu</label>
+                            <span asp-validation-for="Input.ConfirmPassword" class="text-danger"></span>
+                        </div>
+
+                        <button id="registerSubmit" type="submit" class="w-100 btn btn-lg btn-primary mt-2">Đăng ký</button>
+                    </form>
+                </div>
+
+                <div class="col-md-6">
+                    <section>
+                        <h2 class="h5 text-dark mb-3">Sử dụng dịch vụ bên ngoài để đăng ký</h2>
+                        <hr class="my-3" />
+                        @{
+                            if ((Model.ExternalLogins?.Count ?? 0) == 0)
+                            {
+                                <div class="text-dark">
+                                    <p class="text-dark">
+                                        Hiện không có dịch vụ xác thực bên ngoài nào được cấu hình.
+                                        Vui lòng xem <a href="https://go.microsoft.com/fwlink/?LinkID=532715" class="text-primary fw-bold">bài viết này</a>
+                                        để cấu hình ứng dụng ASP.NET hỗ trợ đăng nhập qua dịch vụ bên ngoài.
+                                    </p>
+                                </div>
+                            }
+                            else
+                            {
+                                <form id="external-account" asp-page="./ExternalLogin" asp-route-returnUrl="@Model.ReturnUrl" method="post" class="form-horizontal">
+                                    <div>
+                                        <p>
+                                            @foreach (var provider in Model.ExternalLogins!)
+                                            {
+                                                <button type="submit" class="btn btn-primary" name="provider" value="@provider.Name" title="Log in using your @provider.DisplayName account">@provider.DisplayName</button>
+                                            }
+                                        </p>
+                                    </div>
+                                </form>
+                            }
+                        }
+                    </section>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

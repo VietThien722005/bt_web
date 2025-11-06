@@ -1,0 +1,1440 @@
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\appsettings.Development.json
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\appsettings.json
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.staticwebassets.runtime.json
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.staticwebassets.endpoints.json
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.exe
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.deps.json
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.runtimeconfig.json
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.pdb
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Azure.Core.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Azure.Identity.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Humanizer.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Build.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Common.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Configuration.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Frameworks.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.LibraryModel.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Packaging.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.ProjectModel.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Protocol.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Versioning.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.ClientModel.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.CodeDom.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\af\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ar\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\az\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\bg\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\da\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\el\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fa\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\he\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\hr\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\hu\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\hy\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\id\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\is\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ku\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\lv\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\mt\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\nb\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\nl\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ro\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sk\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sl\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sr\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sv\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\uk\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\vi\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.csproj.AssemblyReference.cache
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.AssemblyInfoInputs.cache
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.AssemblyInfo.cs
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.csproj.CoreCompileInputs.cache
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.MvcApplicationPartsAssemblyInfo.cs
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.RazorAssemblyInfo.cache
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.RazorAssemblyInfo.cs
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\scopedcss\bundle\QuanLyBanHangWeb.styles.css
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\scopedcss\projectbundle\QuanLyBanHangWeb.bundle.scp.css
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ofa40bqe71-b9sayid5wm.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\j9swiz3yzq-90yqlj465b.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vltxs1u3vm-xtxxf3hu2r.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\14ipv7q33s-bqjiyaj88i.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rh65p086id-c2jlpeoesf.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\eb27mqwgz2-erw9l3u2r3.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\9glsckmvxo-aexeepp0ev.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\hh8ihyobdx-d7shbmvgxk.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bww8ud00yd-ausgxo2sd3.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\edcrak57d7-k8d9w2qqmf.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\sf8kf2lula-cosvhxvwiu.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\3tzsqhslk9-ub07r2b239.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\oxk5o6czdw-fvhpjtyr6v.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\k8b25g0zwc-b7pk76d08c.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\8axix7wldr-fsbi9cje9m.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\d5z9sfpxbi-rzd6atqjts.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\u8428c4e9i-ee0r1s7dh0.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tg53r17ghy-dxx9fxp4il.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nlrl0f3xs3-jd9uben2k1.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\1fc4q00scq-khv3u5hwcm.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\8xykfy6qmd-r4e9w2rdcm.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vsrbd71spn-lcd1t2u6c8.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\cynp17w084-c2oey78nd0.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\7o8oyvng68-tdbxkamptv.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\h9vwtoirpy-j5mq2jizvt.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\o5k23vqhrk-06098lyss8.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\iznc766avz-nvvlpmu67g.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ns4583i71s-s35ty4nyc5.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\47012z8l2l-pj5nd1wqec.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\4vzefxwp2m-46ein0sx1k.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bh4v3mdph9-v0zj4ognzu.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\l186vlgaag-37tfw0ft22.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rsc7qacj1u-hrwsygsryq.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\z408qb6q7a-pk9g2wxc8p.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\qfr28sqcy1-ft3s53vfgj.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\0k1i85ntyh-6cfz1n2cew.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\xa379ftczi-6pdc2jztkx.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\lr5hmrr0j7-493y06b0oq.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ivy2s9gwh5-iovd86k7lj.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\higufxz8op-vr1egmr9el.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\s3tglgz8hr-kbrnm935zg.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vw9sls9bhj-jj8uyg4cgr.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ym8tkpcl2i-y7v9cxd14o.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\zzna4nrm5w-notf2xhcfb.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\igscs4x0yk-h1s4sie4z3.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\zap00c0tb5-63fj8s7r0e.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\pogzkicjpz-0j3bgjxly4.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\j3hwsq15kh-47otxtyo56.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\q3naettu8c-4v8eqarkd7.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ldxy2n3w6q-356vix0kms.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ypthv7q62w-83jwlth58m.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\t6e3b82hrf-mrlpezrjn3.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\uocis9wxbx-lzl9nlhx6b.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\2tikzqlmtu-ag7o75518u.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\9muusbdg0a-x0q3zqp4vz.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tpsq5dibur-0i3buxo5is.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\t0qo7o574p-o1o13a6vjx.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\b9lhb08218-ttgo8qnofa.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\a3ygkwa5zy-2z0ns9nrw6.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\n72tga4z7v-9fsxgepwya.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\alqr5we4s2-61n19gt1b8.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\uwfhrc4zz8-xtxxf3hu2r.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\3udvvphyrl-agp80tu62r.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\xxxmel4dgm-st1cbwfwo5.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\r5hol0li2e-unj9p35syc.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\73x6iz5tfr-5vj65cig9w.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\zyx81jz5ds-q2ku51ktnl.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ihy6j7ggp4-2q4vfeazbq.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\h1aelw4xcz-n1oizzvkh6.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\q9s46298xl-o371a8zbv2.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ezlmoj0zlz-7na4sro3qu.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ud48mb4d18-jeal3x0ldm.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\donkqlgeyi-f8imaxxbri.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\t7miqx2jfs-okkk44j0xs.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\0zbrbssssa-0wve5yxp74.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\jqmcx7l98z-cwzlr5n8x4.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ieon6yx68q-npxfuf8dg6.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\q8pus7txyk-wmug9u23qg.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\lkp0mbsvg8-tey0rigmnh.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tq1qes4uuc-j75batdsum.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\acv52tksbb-16095smhkz.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\5lcggc650e-vy0bq9ydhf.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\p0wnz3tzl1-b4skse8du6.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\hqpomip9ml-ab1c3rmv7g.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\985lmtr4j3-u3xrusw2ol.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\a5g7p7pvav-56d2bn4wt9.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\46p0d0yynv-mpyigms19s.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\whnrhft1mu-73kdqttayv.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\1lrmw4akmv-bpk8xqwxhs.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\jjekblirmk-8inm30yfxf.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\2zw7h49emv-ve6x09088i.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\mxly2lpzo0-4gxs3k148c.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\h26a2dpe8e-9b9oa1qrmt.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\gdo38muhrm-fctod5rc9n.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\pizoue782m-l2av4jpuoj.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\gxezayceo5-kbynt5jhd9.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\djhvh1v6ji-25iw1kog22.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\dcf39ki6cy-c2nslu3uf3.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\lsttagzo9g-m39kt2b5c9.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ntn658yu3m-2lgwfvgpvi.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\0ijnwvk4fs-um2aeqy4ik.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bs5tczdqvn-wsezl0heh6.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rh0lega2b5-o4kw7cc6tf.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bxfk8202lh-6ukhryfubh.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rxxg6smxpb-zwph15dxgs.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bd3aewo3i8-u33ctipx7g.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nay8hqbom3-47otxtyo56.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\xeap2sndrp-4v8eqarkd7.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\22zdmamcet-356vix0kms.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ixxkkuriju-ay5nd8zt9x.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bnd2qwx4cj-9oaff4kq20.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\dvj22hmum5-pzqfkb6aqo.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\704mwb43jz-b7iojwaux1.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\c50wx8kz8v-x0q3zqp4vz.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\h5tty0md8l-fwhahm2icz.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\c59aq9qeao-dd6z7egasc.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\s9sb3k8gqd-5pze98is44.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rsgtr2dwk9-mlv21k5csn.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\64tpytz62q-m81owzz4x2.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\t391kdelz3-m81owzz4x2.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.build.json
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.development.json
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBa.E70361FF.Up2Date
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\refint\QuanLyBanHangWeb.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.pdb
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.genruntimeconfig.cache
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\ref\QuanLyBanHangWeb.dll
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ll0sdy5adv-vbxox3q2ue.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\295eu8g1i3-nbapgpd9ke.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\cjv6c5v2eq-026jlb5n1d.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\5xiz77bydu-pr52q77xv5.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\b0xhifid6b-1osbe343o3.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\kv6yoawla0-z5jyisouil.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\gr7bovz7bn-8wp32odq89.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\7a0inyk67v-p3nk51xcsr.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tfdl3uvx0p-9vlqdurdce.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\37kfpbdxcg-gzg17fsnxg.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\txjsq97sth-ah3pp3lhef.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\k1ojfeknk6-fwncb66mza.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vlub5ycu7r-a2dbb9x29j.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\q8yo0xhbbr-thgv8runu5.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nduglg1gc2-bfafo1tmnz.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bh20264dlq-h4ntji30jv.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\r1syul12q7-p33xvwih9q.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\pz5rwehuma-zfwo0h4d8e.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\0heywzqo1j-qbimswpf3t.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ob3sikfhad-dxtu64kria.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\13jk90bbp8-rcboxdxol9.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\pklxz54c55-tdf804hi0t.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vc0c7o99zj-yjf2g6anfm.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rtdjv85wzj-go4rbw5vli.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\13wfjt5b5a-a81e4zkeh7.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\8jc44ugy0s-hk2w1w3d9y.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\4xtvbxr3lv-yf5m37m0mz.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ipuicb9jdz-6ql9jb23m0.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\6oxh9e4cp0-9xd86akl5a.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bw6f96g2ra-wyiwgfzvmt.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\yp40jpu5a4-zt75f24h3r.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\mf339nyfcs-vu3kklfnoq.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\42r48tuksv-68shs9jo1v.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ocjsi135fh-cyer56mjua.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tsv5tdapa4-zzhbizqlk9.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vtgqtkn35a-3n6ep3jmzo.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\dfj5yhbexi-gwndjpfll5.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\x6uy70w9pf-sz6990sd63.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\c4s4setd4q-o4p01wfodq.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vuxyttto9h-v6atfn21x7.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\l2aypj7xq6-0otn6qdwa2.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\9jugzjqv30-u76qalwz83.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\4ga40pj266-j6ganwfwm2.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bml8glw6il-oc6eyl6n8m.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\sj1z1t9hog-juqw4u6ybj.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\09ji59l513-juwdiujy8r.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\iyv2hve772-ql01e7bcc1.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\37yain4kmx-db0tybi8c0.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\hizah0pi6w-p2vbm29tzt.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\xfumb6wenf-o50qkxfb5q.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\133j3nrhhv-1skj7qwd21.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\b448gjb4bt-5wh7i06pqf.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\wfryip271j-0xez1x2iju.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\js24gdalio-ywrzid3dop.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\4wypulao6l-jozjw3ea3t.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rfkxy72fko-mmcvytnxz5.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\9ybaf9v96w-q2emx88g3a.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\8nq81mvtkd-lomb65gvuj.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\zmrgby9cms-cf3toy27fw.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\6m3ckrv394-pdxzpzc6gd.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\th0gwq77w2-90n9vu8c4s.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\u9yqyt5dti-aoouctffdo.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\mwguahgdn6-w22d522zak.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\inr9x304vv-ezbi5kqx8b.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\na4b5j1j14-gzpwhglv3j.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\el7m0ui5a6-3k7npgm8r6.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\yjqcfwc801-bnv5p3pm07.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\kjs7mgrtqb-q0g9f94f0d.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\n5ixenoqg6-l16l1tomdf.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vfdck550tu-enn2bsugaf.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\j2kd73lol7-lz0im0crv5.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\hj2judiaz4-dqqfs0d2l4.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\95zd660swi-8hn3gfsrsx.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nwjou026h7-waf289hwta.gz
+D:\Năm 3 - Kỳ 1\Thiết kế web nâng cao\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\i9tjl3xy71-g9huxo6ofl.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\appsettings.json
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.staticwebassets.endpoints.json
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.staticwebassets.runtime.json
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.exe
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.deps.json
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.runtimeconfig.json
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.pdb
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Humanizer.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.AssemblyInfoInputs.cache
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.AssemblyInfo.cs
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.RazorAssemblyInfo.cache
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.RazorAssemblyInfo.cs
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\scopedcss\bundle\QuanLyBanHangWeb.styles.css
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\scopedcss\projectbundle\QuanLyBanHangWeb.bundle.scp.css
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ofa40bqe71-b9sayid5wm.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\j9swiz3yzq-90yqlj465b.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vltxs1u3vm-xtxxf3hu2r.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\14ipv7q33s-bqjiyaj88i.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rh65p086id-c2jlpeoesf.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\eb27mqwgz2-erw9l3u2r3.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\9glsckmvxo-aexeepp0ev.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\hh8ihyobdx-d7shbmvgxk.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bww8ud00yd-ausgxo2sd3.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\edcrak57d7-k8d9w2qqmf.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\sf8kf2lula-cosvhxvwiu.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\3tzsqhslk9-ub07r2b239.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\oxk5o6czdw-fvhpjtyr6v.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\k8b25g0zwc-b7pk76d08c.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\8axix7wldr-fsbi9cje9m.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\d5z9sfpxbi-rzd6atqjts.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\u8428c4e9i-ee0r1s7dh0.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tg53r17ghy-dxx9fxp4il.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nlrl0f3xs3-jd9uben2k1.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\1fc4q00scq-khv3u5hwcm.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\8xykfy6qmd-r4e9w2rdcm.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vsrbd71spn-lcd1t2u6c8.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\cynp17w084-c2oey78nd0.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\7o8oyvng68-tdbxkamptv.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\h9vwtoirpy-j5mq2jizvt.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\o5k23vqhrk-06098lyss8.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\iznc766avz-nvvlpmu67g.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ns4583i71s-s35ty4nyc5.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\47012z8l2l-pj5nd1wqec.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\4vzefxwp2m-46ein0sx1k.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bh4v3mdph9-v0zj4ognzu.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\l186vlgaag-37tfw0ft22.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rsc7qacj1u-hrwsygsryq.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\z408qb6q7a-pk9g2wxc8p.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\qfr28sqcy1-ft3s53vfgj.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\0k1i85ntyh-6cfz1n2cew.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\xa379ftczi-6pdc2jztkx.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\lr5hmrr0j7-493y06b0oq.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ivy2s9gwh5-iovd86k7lj.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\higufxz8op-vr1egmr9el.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\s3tglgz8hr-kbrnm935zg.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vw9sls9bhj-jj8uyg4cgr.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ym8tkpcl2i-y7v9cxd14o.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\zzna4nrm5w-notf2xhcfb.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\igscs4x0yk-h1s4sie4z3.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\zap00c0tb5-63fj8s7r0e.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\pogzkicjpz-0j3bgjxly4.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\j3hwsq15kh-47otxtyo56.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\q3naettu8c-4v8eqarkd7.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ldxy2n3w6q-356vix0kms.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ypthv7q62w-83jwlth58m.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\t6e3b82hrf-mrlpezrjn3.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\uocis9wxbx-lzl9nlhx6b.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\2tikzqlmtu-ag7o75518u.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\9muusbdg0a-x0q3zqp4vz.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tpsq5dibur-0i3buxo5is.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\t0qo7o574p-o1o13a6vjx.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\b9lhb08218-ttgo8qnofa.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\a3ygkwa5zy-2z0ns9nrw6.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\cjv6c5v2eq-026jlb5n1d.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\5xiz77bydu-pr52q77xv5.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\b0xhifid6b-1osbe343o3.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\kv6yoawla0-z5jyisouil.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\gr7bovz7bn-8wp32odq89.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\7a0inyk67v-p3nk51xcsr.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tfdl3uvx0p-9vlqdurdce.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ll0sdy5adv-vbxox3q2ue.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\n72tga4z7v-9fsxgepwya.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\alqr5we4s2-61n19gt1b8.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\37kfpbdxcg-gzg17fsnxg.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\txjsq97sth-ah3pp3lhef.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\k1ojfeknk6-fwncb66mza.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vlub5ycu7r-a2dbb9x29j.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\q8yo0xhbbr-thgv8runu5.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nduglg1gc2-bfafo1tmnz.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bh20264dlq-h4ntji30jv.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\r1syul12q7-p33xvwih9q.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\pz5rwehuma-zfwo0h4d8e.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\0heywzqo1j-qbimswpf3t.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ob3sikfhad-dxtu64kria.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\13jk90bbp8-rcboxdxol9.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\pklxz54c55-tdf804hi0t.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vc0c7o99zj-yjf2g6anfm.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rtdjv85wzj-go4rbw5vli.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\13wfjt5b5a-a81e4zkeh7.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\8jc44ugy0s-hk2w1w3d9y.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\4xtvbxr3lv-yf5m37m0mz.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ipuicb9jdz-6ql9jb23m0.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\6oxh9e4cp0-9xd86akl5a.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bw6f96g2ra-wyiwgfzvmt.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\yp40jpu5a4-zt75f24h3r.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\mf339nyfcs-vu3kklfnoq.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\42r48tuksv-68shs9jo1v.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ocjsi135fh-cyer56mjua.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tsv5tdapa4-zzhbizqlk9.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vtgqtkn35a-3n6ep3jmzo.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\dfj5yhbexi-gwndjpfll5.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\x6uy70w9pf-sz6990sd63.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\c4s4setd4q-o4p01wfodq.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vuxyttto9h-v6atfn21x7.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\l2aypj7xq6-0otn6qdwa2.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\9jugzjqv30-u76qalwz83.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\4ga40pj266-j6ganwfwm2.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bml8glw6il-oc6eyl6n8m.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\sj1z1t9hog-juqw4u6ybj.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\09ji59l513-juwdiujy8r.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\iyv2hve772-ql01e7bcc1.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\37yain4kmx-db0tybi8c0.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\hizah0pi6w-p2vbm29tzt.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\xfumb6wenf-o50qkxfb5q.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\133j3nrhhv-1skj7qwd21.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\b448gjb4bt-5wh7i06pqf.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\wfryip271j-0xez1x2iju.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\js24gdalio-ywrzid3dop.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\4wypulao6l-jozjw3ea3t.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rfkxy72fko-mmcvytnxz5.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\9ybaf9v96w-q2emx88g3a.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\8nq81mvtkd-lomb65gvuj.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\zmrgby9cms-cf3toy27fw.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\6m3ckrv394-pdxzpzc6gd.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\th0gwq77w2-90n9vu8c4s.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\u9yqyt5dti-aoouctffdo.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\mwguahgdn6-w22d522zak.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\inr9x304vv-ezbi5kqx8b.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\na4b5j1j14-gzpwhglv3j.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\el7m0ui5a6-3k7npgm8r6.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\yjqcfwc801-bnv5p3pm07.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\kjs7mgrtqb-q0g9f94f0d.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\n5ixenoqg6-l16l1tomdf.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vfdck550tu-enn2bsugaf.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\j2kd73lol7-lz0im0crv5.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\hj2judiaz4-dqqfs0d2l4.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\95zd660swi-8hn3gfsrsx.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nwjou026h7-waf289hwta.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\i9tjl3xy71-g9huxo6ofl.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\uwfhrc4zz8-xtxxf3hu2r.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\295eu8g1i3-nbapgpd9ke.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\3udvvphyrl-agp80tu62r.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\xxxmel4dgm-st1cbwfwo5.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\r5hol0li2e-unj9p35syc.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\73x6iz5tfr-5vj65cig9w.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\zyx81jz5ds-q2ku51ktnl.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ihy6j7ggp4-2q4vfeazbq.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\h1aelw4xcz-n1oizzvkh6.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\q9s46298xl-o371a8zbv2.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ezlmoj0zlz-7na4sro3qu.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ud48mb4d18-jeal3x0ldm.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\donkqlgeyi-f8imaxxbri.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\t7miqx2jfs-okkk44j0xs.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\0zbrbssssa-0wve5yxp74.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\jqmcx7l98z-cwzlr5n8x4.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ieon6yx68q-npxfuf8dg6.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\q8pus7txyk-wmug9u23qg.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\lkp0mbsvg8-tey0rigmnh.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tq1qes4uuc-j75batdsum.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\acv52tksbb-16095smhkz.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\5lcggc650e-vy0bq9ydhf.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\p0wnz3tzl1-b4skse8du6.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\hqpomip9ml-ab1c3rmv7g.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\985lmtr4j3-u3xrusw2ol.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\a5g7p7pvav-56d2bn4wt9.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\46p0d0yynv-mpyigms19s.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\whnrhft1mu-73kdqttayv.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\1lrmw4akmv-bpk8xqwxhs.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\jjekblirmk-8inm30yfxf.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\2zw7h49emv-ve6x09088i.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\mxly2lpzo0-4gxs3k148c.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\h26a2dpe8e-9b9oa1qrmt.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\gdo38muhrm-fctod5rc9n.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\pizoue782m-l2av4jpuoj.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\gxezayceo5-kbynt5jhd9.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\djhvh1v6ji-25iw1kog22.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\dcf39ki6cy-c2nslu3uf3.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\lsttagzo9g-m39kt2b5c9.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ntn658yu3m-2lgwfvgpvi.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\0ijnwvk4fs-um2aeqy4ik.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bs5tczdqvn-wsezl0heh6.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rh0lega2b5-o4kw7cc6tf.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bxfk8202lh-6ukhryfubh.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rxxg6smxpb-zwph15dxgs.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bd3aewo3i8-u33ctipx7g.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nay8hqbom3-47otxtyo56.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\xeap2sndrp-4v8eqarkd7.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\22zdmamcet-356vix0kms.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ixxkkuriju-ay5nd8zt9x.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bnd2qwx4cj-9oaff4kq20.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\dvj22hmum5-pzqfkb6aqo.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\704mwb43jz-b7iojwaux1.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\c50wx8kz8v-x0q3zqp4vz.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\h5tty0md8l-fwhahm2icz.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\c59aq9qeao-dd6z7egasc.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\s9sb3k8gqd-5pze98is44.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rsgtr2dwk9-mlv21k5csn.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\64tpytz62q-m81owzz4x2.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\t391kdelz3-m81owzz4x2.gz
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBa.E70361FF.Up2Date
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\refint\QuanLyBanHangWeb.dll
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.pdb
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.genruntimeconfig.cache
+C:\Users\ADMIN\Downloads\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\ref\QuanLyBanHangWeb.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\appsettings.Development.json
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.staticwebassets.endpoints.json
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\appsettings.json
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.staticwebassets.runtime.json
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.exe
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.deps.json
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.runtimeconfig.json
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\QuanLyBanHangWeb.pdb
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Azure.Core.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Azure.Identity.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Humanizer.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Build.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Common.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Configuration.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Frameworks.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.LibraryModel.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Packaging.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.ProjectModel.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Protocol.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\NuGet.Versioning.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.ClientModel.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.CodeDom.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Memory.Data.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\af\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ar\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\az\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\bg\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\da\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\el\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fa\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\he\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\hr\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\hu\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\hy\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\id\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\is\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ku\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\lv\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\mt\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\nb\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\nl\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ro\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sk\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sl\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sr\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\sv\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\uk\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\vi\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.csproj.AssemblyReference.cache
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.AssemblyInfoInputs.cache
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.AssemblyInfo.cs
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.csproj.CoreCompileInputs.cache
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.MvcApplicationPartsAssemblyInfo.cs
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.RazorAssemblyInfo.cache
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.RazorAssemblyInfo.cs
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\scopedcss\bundle\QuanLyBanHangWeb.styles.css
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\scopedcss\projectbundle\QuanLyBanHangWeb.bundle.scp.css
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ofa40bqe71-b9sayid5wm.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\j9swiz3yzq-90yqlj465b.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vltxs1u3vm-xtxxf3hu2r.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\14ipv7q33s-bqjiyaj88i.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rh65p086id-c2jlpeoesf.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\eb27mqwgz2-erw9l3u2r3.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\9glsckmvxo-aexeepp0ev.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\hh8ihyobdx-d7shbmvgxk.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bww8ud00yd-ausgxo2sd3.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\edcrak57d7-k8d9w2qqmf.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\sf8kf2lula-cosvhxvwiu.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\3tzsqhslk9-ub07r2b239.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\oxk5o6czdw-fvhpjtyr6v.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\k8b25g0zwc-b7pk76d08c.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\8axix7wldr-fsbi9cje9m.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\d5z9sfpxbi-rzd6atqjts.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\u8428c4e9i-ee0r1s7dh0.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tg53r17ghy-dxx9fxp4il.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nlrl0f3xs3-jd9uben2k1.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\1fc4q00scq-khv3u5hwcm.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\8xykfy6qmd-r4e9w2rdcm.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vsrbd71spn-lcd1t2u6c8.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\cynp17w084-c2oey78nd0.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\7o8oyvng68-tdbxkamptv.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\h9vwtoirpy-j5mq2jizvt.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\o5k23vqhrk-06098lyss8.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\iznc766avz-nvvlpmu67g.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ns4583i71s-s35ty4nyc5.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\47012z8l2l-pj5nd1wqec.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\4vzefxwp2m-46ein0sx1k.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bh4v3mdph9-v0zj4ognzu.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\l186vlgaag-37tfw0ft22.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rsc7qacj1u-hrwsygsryq.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\z408qb6q7a-pk9g2wxc8p.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\qfr28sqcy1-ft3s53vfgj.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\0k1i85ntyh-6cfz1n2cew.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\xa379ftczi-6pdc2jztkx.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\lr5hmrr0j7-493y06b0oq.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ivy2s9gwh5-iovd86k7lj.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\higufxz8op-vr1egmr9el.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\s3tglgz8hr-kbrnm935zg.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vw9sls9bhj-jj8uyg4cgr.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ym8tkpcl2i-y7v9cxd14o.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\zzna4nrm5w-notf2xhcfb.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\igscs4x0yk-h1s4sie4z3.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\zap00c0tb5-63fj8s7r0e.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\pogzkicjpz-0j3bgjxly4.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\j3hwsq15kh-47otxtyo56.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\q3naettu8c-4v8eqarkd7.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ldxy2n3w6q-356vix0kms.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ypthv7q62w-83jwlth58m.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\t6e3b82hrf-mrlpezrjn3.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\uocis9wxbx-lzl9nlhx6b.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\2tikzqlmtu-ag7o75518u.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\9muusbdg0a-x0q3zqp4vz.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tpsq5dibur-0i3buxo5is.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\t0qo7o574p-o1o13a6vjx.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\b9lhb08218-ttgo8qnofa.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\a3ygkwa5zy-2z0ns9nrw6.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\cjv6c5v2eq-026jlb5n1d.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\5xiz77bydu-pr52q77xv5.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\b0xhifid6b-1osbe343o3.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\kv6yoawla0-z5jyisouil.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\gr7bovz7bn-8wp32odq89.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\7a0inyk67v-p3nk51xcsr.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tfdl3uvx0p-9vlqdurdce.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ll0sdy5adv-vbxox3q2ue.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\n72tga4z7v-9fsxgepwya.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\alqr5we4s2-61n19gt1b8.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\37kfpbdxcg-gzg17fsnxg.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\txjsq97sth-ah3pp3lhef.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\k1ojfeknk6-fwncb66mza.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vlub5ycu7r-a2dbb9x29j.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\q8yo0xhbbr-thgv8runu5.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nduglg1gc2-bfafo1tmnz.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bh20264dlq-h4ntji30jv.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\r1syul12q7-p33xvwih9q.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\pz5rwehuma-zfwo0h4d8e.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\0heywzqo1j-qbimswpf3t.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ob3sikfhad-dxtu64kria.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\13jk90bbp8-rcboxdxol9.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\pklxz54c55-tdf804hi0t.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vc0c7o99zj-yjf2g6anfm.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rtdjv85wzj-go4rbw5vli.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\13wfjt5b5a-a81e4zkeh7.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\8jc44ugy0s-hk2w1w3d9y.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\4xtvbxr3lv-yf5m37m0mz.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ipuicb9jdz-6ql9jb23m0.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\6oxh9e4cp0-9xd86akl5a.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bw6f96g2ra-wyiwgfzvmt.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\yp40jpu5a4-zt75f24h3r.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\mf339nyfcs-vu3kklfnoq.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\42r48tuksv-68shs9jo1v.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ocjsi135fh-cyer56mjua.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tsv5tdapa4-zzhbizqlk9.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vtgqtkn35a-3n6ep3jmzo.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\dfj5yhbexi-gwndjpfll5.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\x6uy70w9pf-sz6990sd63.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\c4s4setd4q-o4p01wfodq.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vuxyttto9h-v6atfn21x7.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\l2aypj7xq6-0otn6qdwa2.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\9jugzjqv30-u76qalwz83.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\4ga40pj266-j6ganwfwm2.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bml8glw6il-oc6eyl6n8m.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\sj1z1t9hog-juqw4u6ybj.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\09ji59l513-juwdiujy8r.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\iyv2hve772-ql01e7bcc1.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\37yain4kmx-db0tybi8c0.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\hizah0pi6w-p2vbm29tzt.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\xfumb6wenf-o50qkxfb5q.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\133j3nrhhv-1skj7qwd21.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\b448gjb4bt-5wh7i06pqf.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\wfryip271j-0xez1x2iju.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\js24gdalio-ywrzid3dop.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\4wypulao6l-jozjw3ea3t.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rfkxy72fko-mmcvytnxz5.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\9ybaf9v96w-q2emx88g3a.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\8nq81mvtkd-lomb65gvuj.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\zmrgby9cms-cf3toy27fw.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\6m3ckrv394-pdxzpzc6gd.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\th0gwq77w2-90n9vu8c4s.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\u9yqyt5dti-aoouctffdo.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\mwguahgdn6-w22d522zak.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\inr9x304vv-ezbi5kqx8b.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\na4b5j1j14-gzpwhglv3j.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\el7m0ui5a6-3k7npgm8r6.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\yjqcfwc801-bnv5p3pm07.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\kjs7mgrtqb-q0g9f94f0d.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\n5ixenoqg6-l16l1tomdf.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\vfdck550tu-enn2bsugaf.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\j2kd73lol7-lz0im0crv5.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\hj2judiaz4-dqqfs0d2l4.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\95zd660swi-8hn3gfsrsx.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nwjou026h7-waf289hwta.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\i9tjl3xy71-g9huxo6ofl.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\uwfhrc4zz8-xtxxf3hu2r.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\295eu8g1i3-nbapgpd9ke.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\3udvvphyrl-agp80tu62r.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\xxxmel4dgm-st1cbwfwo5.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\r5hol0li2e-unj9p35syc.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\73x6iz5tfr-5vj65cig9w.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\zyx81jz5ds-q2ku51ktnl.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ihy6j7ggp4-2q4vfeazbq.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\h1aelw4xcz-n1oizzvkh6.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\q9s46298xl-o371a8zbv2.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ezlmoj0zlz-7na4sro3qu.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ud48mb4d18-jeal3x0ldm.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\donkqlgeyi-f8imaxxbri.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\t7miqx2jfs-okkk44j0xs.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\0zbrbssssa-0wve5yxp74.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\jqmcx7l98z-cwzlr5n8x4.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ieon6yx68q-npxfuf8dg6.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\q8pus7txyk-wmug9u23qg.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\lkp0mbsvg8-tey0rigmnh.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\tq1qes4uuc-j75batdsum.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\acv52tksbb-16095smhkz.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\5lcggc650e-vy0bq9ydhf.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\p0wnz3tzl1-b4skse8du6.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\hqpomip9ml-ab1c3rmv7g.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\985lmtr4j3-u3xrusw2ol.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\a5g7p7pvav-56d2bn4wt9.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\46p0d0yynv-mpyigms19s.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\whnrhft1mu-73kdqttayv.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\1lrmw4akmv-bpk8xqwxhs.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\jjekblirmk-8inm30yfxf.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\2zw7h49emv-ve6x09088i.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\mxly2lpzo0-4gxs3k148c.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\h26a2dpe8e-9b9oa1qrmt.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\gdo38muhrm-fctod5rc9n.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\pizoue782m-l2av4jpuoj.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\gxezayceo5-kbynt5jhd9.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\djhvh1v6ji-25iw1kog22.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\dcf39ki6cy-c2nslu3uf3.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\lsttagzo9g-m39kt2b5c9.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ntn658yu3m-2lgwfvgpvi.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\0ijnwvk4fs-um2aeqy4ik.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bs5tczdqvn-wsezl0heh6.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rh0lega2b5-o4kw7cc6tf.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bxfk8202lh-6ukhryfubh.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rxxg6smxpb-zwph15dxgs.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bd3aewo3i8-u33ctipx7g.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\nay8hqbom3-47otxtyo56.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\xeap2sndrp-4v8eqarkd7.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\22zdmamcet-356vix0kms.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\ixxkkuriju-ay5nd8zt9x.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\bnd2qwx4cj-9oaff4kq20.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\dvj22hmum5-pzqfkb6aqo.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\704mwb43jz-b7iojwaux1.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\c50wx8kz8v-x0q3zqp4vz.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\h5tty0md8l-fwhahm2icz.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\c59aq9qeao-dd6z7egasc.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\s9sb3k8gqd-5pze98is44.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\rsgtr2dwk9-mlv21k5csn.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\64tpytz62q-m81owzz4x2.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\compressed\t391kdelz3-m81owzz4x2.gz
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.build.json
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.development.json
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBa.E70361FF.Up2Date
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\refint\QuanLyBanHangWeb.dll
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.pdb
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\QuanLyBanHangWeb.genruntimeconfig.cache
+D:\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\QuanLyBanHangWeb\obj\Debug\net9.0\ref\QuanLyBanHangWeb.dll
